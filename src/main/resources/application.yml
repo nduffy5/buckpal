@@ -1,2 +1,9 @@
 buckpal:
   transferThreshold: 10000
+
+redis:
+  host: ${REDIS_HOST:localhost}
+  port: ${REDIS_PORT:6379}
+  lock:
+    leaseSeconds: 30
+    waitSeconds: 10
