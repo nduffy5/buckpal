@@ -1,0 +1,35 @@
+# Byte-compiled / optimised / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Test artefacts – never needed in the production image
+tests/
+.pytest_cache/
+
+# Virtual environments created locally
+.venv/
+venv/
+env/
+
+# Development dependency manifest
+requirements-dev.txt
+
+# Editor / IDE metadata
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Version control
+.git/
+.gitignore
+
+# CI / CD
+.github/
+
+# Miscellaneous
+*.md
+*.log
+.DS_Store
