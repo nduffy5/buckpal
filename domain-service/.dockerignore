@@ -1,0 +1,30 @@
+# Byte-compiled / optimised / DLL files
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+
+# Test artefacts
+.pytest_cache
+tests/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv
+venv/
+env/
+
+# Editor / OS noise
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Git
+.git
+.gitignore
+
+# CI
+.github/
