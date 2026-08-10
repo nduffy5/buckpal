@@ -1,2 +1,9 @@
 buckpal:
   transferThreshold: 10000
+  # buckpal.lock.wait-seconds: how long to wait to acquire a distributed lock (default: 5)
+  # buckpal.lock.lease-seconds: how long a distributed lock is held before auto-release (default: 10)
+
+spring:
+  redis:
+    host: ${REDIS_HOST:localhost}
+    port: ${REDIS_PORT:6379}
