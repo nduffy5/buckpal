@@ -1,0 +1,9 @@
+pyproject.toml
+domain_service/__init__.py
+domain_service/main.py
+domain_service.egg-info/PKG-INFO
+domain_service.egg-info/SOURCES.txt
+domain_service.egg-info/dependency_links.txt
+domain_service.egg-info/requires.txt
+domain_service.egg-info/top_level.txt
+tests/test_placeholder.py
