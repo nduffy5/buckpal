@@ -1,0 +1,14 @@
+setup.py
+domain_service/__init__.py
+domain_service/config.py
+domain_service/domain.py
+domain_service/main.py
+domain_service/schemas.py
+domain_service/services.py
+domain_service.egg-info/PKG-INFO
+domain_service.egg-info/SOURCES.txt
+domain_service.egg-info/dependency_links.txt
+domain_service.egg-info/requires.txt
+domain_service.egg-info/top_level.txt
+tests/__init__.py
+tests/test_api.py
