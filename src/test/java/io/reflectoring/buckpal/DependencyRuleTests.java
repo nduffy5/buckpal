@@ -1,6 +1,9 @@
 package io.reflectoring.buckpal;
 
+import com.tngtech.archunit.core.domain.JavaClasses;
 import com.tngtech.archunit.core.importer.ClassFileImporter;
+import com.tngtech.archunit.lang.syntax.ArchRuleDefinition;
+import io.reflectoring.buckpal.application.port.out.AccountLock;
 import io.reflectoring.buckpal.archunit.HexagonalArchitecture;
 import org.junit.jupiter.api.Test;
 
@@ -43,6 +46,19 @@ class DependencyRuleTests {
 				)
 				.check(new ClassFileImporter()
 						.importPackages("io.reflectoring.buckpal.."));
+	}
+
+	@Test
+	void adapterAccountLockImplementationsDoNotDependOnDomainServices() {
+		JavaClasses importedClasses = new ClassFileImporter()
+				.importPackages("io.reflectoring.buckpal..");
+
+		ArchRuleDefinition.classes()
+				.that().implement(AccountLock.class)
+				.and().resideInAPackage("..adapter..")
+				.should().onlyDependOnClassesThat()
+				.resideOutsideOfPackage("..application.domain.service..")
+				.check(importedClasses);
 	}
 
 }
