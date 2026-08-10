@@ -1,2 +1,11 @@
 buckpal:
   transferThreshold: 10000
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  health:
+    probes:
+      enabled: true
