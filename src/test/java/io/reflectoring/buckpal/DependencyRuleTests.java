@@ -17,6 +17,7 @@ class DependencyRuleTests {
 				.withAdaptersLayer("adapter")
 				.incoming("in.web")
 				.outgoing("out.persistence")
+				.outgoing("out.domain")
 				.and()
 
 				.withApplicationLayer("application")
